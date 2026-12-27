@@ -1,0 +1,49 @@
+{
+  "autoupdate": {
+    "hash": {
+      "regex": "(?m)^$sha256\\s+SayMint-{ScoopVersion}-x64-setup\\.exe$",
+      "url": "https://github.com/tianwening/saymint-releases/releases/download/v{ScoopVersion}/SHA256SUMS.txt"
+    },
+    "url": "https://github.com/tianwening/saymint-releases/releases/download/v{ScoopVersion}/SayMint-{ScoopVersion}-x64-setup.exe"
+  },
+  "bin": [
+    "saymint.exe"
+  ],
+  "checkver": {
+    "regex": "<title>SayMint v(\\d+\\.\\d+\\.\\d+)</title>",
+    "url": "https://github.com/tianwening/saymint-releases/releases.atom"
+  },
+  "description": "语音输入与会议记录，按快捷键把话写进当前输入框",
+  "hash": "5a3e81628185cc5d6ecf7306919cd62577149466967fad90bb8d0348ba3a40a5",
+  "homepage": "https://saymint.tianwening.ccwu.cc/",
+  "installer": {
+    "args": [
+      "/S",
+      "/NS",
+      "/D=$dir"
+    ]
+  },
+  "license": {
+    "identifier": "LicenseRef-Proprietary"
+  },
+  "notes": [
+    "SayMint 安装包未签名，Windows 可能提示未知发布者，选择「仍要运行」即可。",
+    "Windows installers are unsigned; if Windows warns about an unknown publisher, choose \"Run anyway\".",
+    "本应用由 Scoop 管理，请用 scoop update saymint 更新，应用内自动更新不会改动 Scoop 管理的文件。",
+    "SayMint is managed by Scoop here; run scoop update saymint instead of the in-app updater."
+  ],
+  "shortcuts": [
+    [
+      "saymint.exe",
+      "SayMint"
+    ]
+  ],
+  "uninstaller": {
+    "args": [
+      "/S"
+    ],
+    "file": "uninstall.exe"
+  },
+  "url": "https://github.com/tianwening/saymint-releases/releases/download/v1.0.12/SayMint-1.0.12-x64-setup.exe",
+  "version": "1.0.12"
+}
