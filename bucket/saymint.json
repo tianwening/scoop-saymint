@@ -14,7 +14,7 @@
     "url": "https://github.com/tianwening/saymint-releases/releases.atom"
   },
   "description": "语音输入与会议记录，按快捷键把话写进当前输入框",
-  "hash": "477f00781dd59a2bf0d9cfc7e6058477f8ec3b90fa79f124d67e67d01417d386",
+  "hash": "6ae679419a446a301cf43663dfc071c3bee332f43159add99f5a5721bcbcd7fa",
   "homepage": "https://saymint.tianwening.ccwu.cc/",
   "installer": {
     "args": [
@@ -44,6 +44,6 @@
     ],
     "file": "uninstall.exe"
   },
-  "url": "https://github.com/tianwening/saymint-releases/releases/download/v1.0.16/SayMint-1.0.16-x64-setup.exe",
-  "version": "1.0.16"
+  "url": "https://github.com/tianwening/saymint-releases/releases/download/v1.0.17/SayMint-1.0.17-x64-setup.exe",
+  "version": "1.0.17"
 }
